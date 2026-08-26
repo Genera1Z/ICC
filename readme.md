@@ -17,7 +17,7 @@ Extensive experiments on complex video OCL benchmarks demonstrate that ICC avoid
 
 
 
-<!-- ## 🎉 Accepted to BMVC 2026 as a Poster -->
+## 🎉 Accepted to BMVC 2026 as a Poster
 
 Official source code, model checkpoints and training logs for paper "**Cycle Consistency in Video Object-Centric Learning**".
 
