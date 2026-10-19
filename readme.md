@@ -2,8 +2,10 @@
 
 
 
-[![](https://img.shields.io/badge/arXiv-2605.30211-red)](https://arxiv.org/abs/2605.30211)<!-- [![](https://img.shields.io/badge/explain-poster-yellow)](https://www.python.org) -->
-[![](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![](https://img.shields.io/badge/arXiv-2605.30211-red)](https://arxiv.org/abs/2605.30211)
+[![](https://img.shields.io/badge/explain-poster-orange)](poster.pdf)
+[![](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![](https://img.shields.io/badge/seeds-42,43,44-green)](LICENSE)
 [![](https://img.shields.io/badge/model-checkpoints-blue)](https://github.com/Genera1Z/ICC#-model-checkpoints--training-logs)
 [![](https://img.shields.io/badge/training-logs-purple)](https://github.com/Genera1Z/ICC#-model-checkpoints--training-logs)
 
