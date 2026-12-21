@@ -3,6 +3,7 @@
 
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 [![](https://img.shields.io/badge/arXiv-2605.30211-red)](https://arxiv.org/abs/2605.30211)
 [![](https://img.shields.io/badge/explain-poster-orange)](poster.pdf)
 [![](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
